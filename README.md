@@ -6,7 +6,7 @@ Through this profile, I want to bring together my academic projects, studies, an
 
 
 <div align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Archivo+Black&size=22&duration=2250&pause=1000&color=E5A93B&width=435&lines=Welcome!" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Archivo+Black&size=22&duration=2250&pause=1000&color=E6193C&width=435&lines=Welcome!" alt="Typing SVG" /></a>
   </a>
 </div>
 
